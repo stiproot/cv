@@ -215,6 +215,15 @@ const sections: Section[] = [
         ],
       },
       {
+        title: "h",
+        description:
+          "An agent orchestration harness: composes coding agents (Claude, Codex and others) into durable workflows, chains and review panels, on a Go kernel that owns every process it starts. Its own pull requests are implemented, reviewed across two providers, gated and merged by h.",
+        stack: ["Go", "TypeScript", "Effect", "NATS JetStream"],
+        stackLabel: "Stack",
+        links: [{ kind: "site", label: "Website", href: "https://stiproot-h.web.app" }],
+        linksLabel: "Link",
+      },
+      {
         title: "vizzle",
         description:
           "UML visualization for git: parses a codebase or a git diff and draws class and component diagrams, as Mermaid or an interactive page, with changes highlighted. Keeps architecture diagrams in docs true to the code, failing CI when they drift.",

@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "h@h-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "h-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "stiproot/h"
+      }
+    }
+  }
+}
